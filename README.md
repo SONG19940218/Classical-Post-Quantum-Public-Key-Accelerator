@@ -10,10 +10,6 @@ big-number unit, NTT/INTT butterflies, coefficient/vector ALU, fixed-point
 complex FFT, streaming HASH interface, secure key slots, and fault/side-channel
 monitor logic.
 
-The RTL is ASIC-synthesizable Verilog-2005 and contains no inferred latches.
-All RTL headers carry `Copyright K.K.` and no vendor derivative identifiers.
-The deliverable uses a single flat `rtl/` directory.
-
 ## Generation Attribution
 
 The RTL, verification collateral, and documentation in this package were
@@ -64,23 +60,6 @@ pka_pqc_ip/
 | `pka_sram_1r1w` | Simple dual-port SRAM wrapper used for process-data storage |
 | `pka_monitor` | Self-test, fault aggregation, DPA/TA protection control |
 
-## Arithmetic Constraints
-
-- No `/` or `%` operators in active RTL; all reductions use shift/add or the
-  shared constant-modulus reducer.
-- No wide multiplier remains. Each shared lane contains only the native 32x32
-  datapath multiplier plus two 16x16 cross-term multipliers for 48-bit
-  low-product and reciprocal-compression reconstruction.
-- NTT, SCALAR, COEFF, and FFT share the four `pka_arith_lane` instances through
-  `pka_arith_unit`.
-- Large-number compare and shift operations use `pka_bignum_basic_unit`; small
-  field/coefficient operations remain local to their blocks.
-- Process data for NTT and coefficient engines is held in banked 1R1W SRAM
-  rather than large flip-flop arrays.
-- No dynamic part-selects (`[var +: W]` / `[var -: W]`); packed vector fragments
-  are split into two-dimensional generate arrays and accessed by index.
-- All modules use active-low asynchronous reset with synchronous release.
-- No `function`, `package`, `initial`, or `$display` statements in RTL.
 
 ## Verification
 
