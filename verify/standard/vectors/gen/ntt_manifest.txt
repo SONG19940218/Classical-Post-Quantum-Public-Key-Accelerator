@@ -1,0 +1,14 @@
+# name op len param exp_err a_file b_file acc_file exp_file
+ntt203_fwd 0 256 0 0 ntt203_fwd_a.hex ntt203_fwd_b.hex ntt203_fwd_acc.hex ntt203_fwd_exp.hex
+ntt203_inv 1 256 0 0 ntt203_inv_a.hex ntt203_inv_b.hex ntt203_inv_acc.hex ntt203_inv_exp.hex
+ntt203_pwm 3 256 0 0 ntt203_pwm_a.hex ntt203_pwm_b.hex ntt203_pwm_acc.hex ntt203_pwm_exp.hex
+ntt203_pwm_acc 3 256 8 0 ntt203_pwm_acc_a.hex ntt203_pwm_acc_b.hex ntt203_pwm_acc_acc.hex ntt203_pwm_acc_exp.hex
+ntt204_fwd 0 256 1 0 ntt204_fwd_a.hex ntt204_fwd_b.hex ntt204_fwd_acc.hex ntt204_fwd_exp.hex
+ntt204_inv 1 256 1 0 ntt204_inv_a.hex ntt204_inv_b.hex ntt204_inv_acc.hex ntt204_inv_exp.hex
+ntt204_pwm 3 256 1 0 ntt204_pwm_a.hex ntt204_pwm_b.hex ntt204_pwm_acc.hex ntt204_pwm_exp.hex
+ntt204_fwd_65 0 256 1 0 ntt204_fwd_65_a.hex ntt204_fwd_65_b.hex ntt204_fwd_65_acc.hex ntt204_fwd_65_exp.hex
+ntt204_inv_65 1 256 1 0 ntt204_inv_65_a.hex ntt204_inv_65_b.hex ntt204_inv_65_acc.hex ntt204_inv_65_exp.hex
+ntt204_pwm_65 3 256 1 0 ntt204_pwm_65_a.hex ntt204_pwm_65_b.hex ntt204_pwm_65_acc.hex ntt204_pwm_65_exp.hex
+ntt204_fwd_87 0 256 1 0 ntt204_fwd_87_a.hex ntt204_fwd_87_b.hex ntt204_fwd_87_acc.hex ntt204_fwd_87_exp.hex
+ntt204_inv_87 1 256 1 0 ntt204_inv_87_a.hex ntt204_inv_87_b.hex ntt204_inv_87_acc.hex ntt204_inv_87_exp.hex
+ntt204_pwm_87 3 256 1 0 ntt204_pwm_87_a.hex ntt204_pwm_87_b.hex ntt204_pwm_87_acc.hex ntt204_pwm_87_exp.hex

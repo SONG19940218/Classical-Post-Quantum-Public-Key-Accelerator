@@ -1,0 +1,7 @@
+# name op n param tol a_file b_file exp_file
+fft_cmul 1 4 0 1 fft_cmul_a.hex fft_cmul_b.hex fft_cmul_exp.hex
+fft_dft_impulse_n512 0 1024 0 64 fft_dft_impulse_n512_a.hex fft_dft_impulse_n512_b.hex fft_dft_impulse_n512_exp.hex
+fft_dft_impulse_n1024 0 2048 0 64 fft_dft_impulse_n1024_a.hex fft_dft_impulse_n1024_b.hex fft_dft_impulse_n1024_exp.hex
+fft_norm_small_eq 3 8 0 0 fft_norm_small_eq_a.hex fft_norm_small_eq_b.hex fft_norm_small_eq_exp.hex
+fft_norm_small_gt 3 8 0 0 fft_norm_small_gt_a.hex fft_norm_small_gt_b.hex fft_norm_small_gt_exp.hex
+fft_gauss_lfsr_contract 2 16 0 0 fft_gauss_lfsr_contract_a.hex fft_gauss_lfsr_contract_b.hex fft_gauss_lfsr_contract_exp.hex

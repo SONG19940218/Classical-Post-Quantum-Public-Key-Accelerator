@@ -1,0 +1,9 @@
+# name alg msg_bytes md_bytes msg_file msg_words md_file md_words
+shake128 0 0 16 hash_shake128_msg.hex 0 hash_shake128_md.hex 4
+shake256 1 0 32 hash_shake256_msg.hex 0 hash_shake256_md.hex 8
+sha3_256 2 0 32 hash_sha3_256_msg.hex 0 hash_sha3_256_md.hex 8
+sha3_512 3 0 64 hash_sha3_512_msg.hex 0 hash_sha3_512_md.hex 16
+sha256 4 215 32 hash_sha256_msg.hex 54 hash_sha256_md.hex 8
+sha512 5 215 64 hash_sha512_msg.hex 54 hash_sha512_md.hex 16
+sm3_abc 6 3 32 hash_sm3_abc_msg.hex 1 hash_sm3_abc_md.hex 8
+sm3_abcd16 6 64 32 hash_sm3_abcd16_msg.hex 16 hash_sm3_abcd16_md.hex 8

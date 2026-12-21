@@ -1,0 +1,30 @@
+{
+  "generated_by": "verify/standard/gen_std_vectors.py",
+  "standards": {
+    "FIPS 203": "ML-KEM (KeyGen/Encaps/Decaps; NTT/INTT/MultiplyNTTs/Compress/Decompress/CBD/SampleNTT/ByteEncode)",
+    "FIPS 204": "ML-DSA (KeyGen; NTT/INTT/PointwiseNTT; Power2Round/Decompose/MakeHint/UseHint; BitPack/SimpleBitPack; SampleNTT/RejBoundedPoly)",
+    "FIPS 202": "SHAKE128/SHAKE256/SHA3-256/SHA3-512 (hash IF protocol with external HIF model)",
+    "FIPS 180-4": "SHA-256/SHA-512 (hash IF protocol with external HIF model)",
+    "SP 800-186": "P-256/P-521 modulus and base point Gx/Gy for scalar Montgomery/modinv/Hensel/TRUNC vectors",
+    "Falcon spec": "Table 3.1 SamplerZ RCDT, Table 3.2 KAT line 1, FFT/norm-check algorithm",
+    "GB/T 32905-2016": "SM3 Appendix A.1/A.2 vectors (draft-sca-cfrg-sm3-01 Appendix A mirror)"
+  },
+  "acvp": [
+    "ML-KEM-keyGen-FIPS203",
+    "ML-DSA-keyGen-FIPS204",
+    "SHA2-256-1.0",
+    "SHA2-512-1.0",
+    "SHA3-256-2.0",
+    "SHA3-512-2.0",
+    "SHAKE-128-1.0",
+    "SHAKE-256-1.0"
+  ],
+  "counts": {
+    "scalar": 35,
+    "ntt": 13,
+    "coeff": 33,
+    "coeff_stream": 4,
+    "fft": 6,
+    "hash": 8
+  }
+}
