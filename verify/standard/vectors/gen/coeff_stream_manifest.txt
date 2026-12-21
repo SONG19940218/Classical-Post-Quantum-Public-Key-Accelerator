@@ -1,0 +1,5 @@
+# name op len param stream_file beats exp_file
+coeff203_cbd_eta3 11 256 12 coeff203_cbd_eta3_stream.hex 24 coeff203_cbd_eta3_exp.hex
+coeff203_cbd_eta2 11 256 8 coeff203_cbd_eta2_stream.hex 16 coeff203_cbd_eta2_exp.hex
+coeff203_uniform 12 256 0 coeff203_uniform_stream.hex 512 coeff203_uniform_exp.hex
+coeff204_uniform 12 256 1 coeff204_uniform_stream.hex 512 coeff204_uniform_exp.hex
